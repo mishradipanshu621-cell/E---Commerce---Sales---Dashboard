@@ -7,7 +7,9 @@ This project is an interactive E-Commerce Sales Dashboard developed using Micros
 
 ## Dashboard Preview
 
-![E-Commerce Sales Dashboard](dashboard.png)
+
+![E-Commerce Sales Dashboard](dashboard.png.png)
+
 
 ## Tools & Technologies
 
