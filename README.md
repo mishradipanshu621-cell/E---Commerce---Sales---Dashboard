@@ -1,6 +1,8 @@
 # E-Commerce Sales Dashboard | Power BI
 
-## Project Overview
+## Project Overview                                                                                                                                                                                                                                                                                                                      ## Dashboard Preview
+
+![E-Commerce Sales Dashboard](dashboard.png)
 This project is an interactive E-Commerce Sales Dashboard developed using Microsoft Power BI. It provides insights into sales performance, profit, quantity, customer trends, product categories, and payment methods.
 
 ## Tools & Technologies
